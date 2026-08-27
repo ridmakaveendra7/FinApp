@@ -24,4 +24,4 @@ jobs:
         run: semgrep --version
 
       - name: Run Semgrep
-        run: semgrep scan --config p/default --error
+        run: semgrep scan --config p/default --error  --verbose
